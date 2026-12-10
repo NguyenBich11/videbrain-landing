@@ -250,11 +250,11 @@ test('next.config.mjs enables trailingSlash for 404-free static hosting of sub-r
 test('siteConfig includes official Facebook and LinkedIn social links', () => {
   assert.equal(
     siteConfig.socialLinks.facebook,
-    'https://www.facebook.com/profile.php?id=61596140511452'
+    'https://www.facebook.com/profile.php?id=61597062362205'
   );
   assert.equal(
     siteConfig.socialLinks.linkedin,
-    'https://www.linkedin.com/company/videbrain-organizational-second-brain/'
+    'https://www.linkedin.com/company/videbrain-organizational-second-brain/?viewAsMember=true'
   );
 });
 

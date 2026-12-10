@@ -1,6 +1,6 @@
-import Link from 'next/link';
-import { siteConfig, withBasePath } from '@/config/site';
-import { NAV_LINKS } from '@/data/landing';
+import Link from "next/link";
+import { siteConfig, withBasePath } from "@/config/site";
+import { NAV_LINKS } from "@/data/landing";
 
 interface FooterProps {
   isSubpage?: boolean;
@@ -15,12 +15,16 @@ export function Footer({ isSubpage = false }: FooterProps) {
       <div className="mx-auto max-w-7xl px-4 pb-6 pt-10 sm:px-6 sm:pb-8 sm:pt-14 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand column */}
-          <div className="lg:col-span-4">
-            <Link href="/" className="inline-block" aria-label={siteConfig.fullName}>
+          <div className="lg:col-span-5">
+            <Link
+              href="/"
+              className="inline-block"
+              aria-label={siteConfig.fullName}
+            >
               {/* Dark-surface vector SVG logo adapted for bg-brand-espresso (#2F221A) */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={withBasePath('/images/brand/logo-dark.svg')}
+                src={withBasePath("/images/brand/logo-dark.svg")}
                 alt={siteConfig.fullName}
                 width={226}
                 height={44}
@@ -37,12 +41,12 @@ export function Footer({ isSubpage = false }: FooterProps) {
             </p>
           </div>
 
-          {/* Navigation column (2 columns) */}
-          <div className="lg:col-span-4">
+          {/* Navigation column */}
+          <div className="lg:col-span-2">
             <h3 className="text-xs font-semibold uppercase tracking-wider text-white">
               Sản phẩm
             </h3>
-            <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5 text-sm">
+            <ul className="mt-4 space-y-2.5 text-sm">
               {NAV_LINKS.map((item) => (
                 <li key={item.href}>
                   <a
@@ -102,7 +106,7 @@ export function Footer({ isSubpage = false }: FooterProps) {
           </div>
 
           {/* Legal column */}
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-3">
             <h3 className="text-xs font-semibold uppercase tracking-wider text-white">
               Pháp lý &amp; Chính sách
             </h3>
@@ -123,21 +127,15 @@ export function Footer({ isSubpage = false }: FooterProps) {
                   Chính sách bảo mật
                 </Link>
               </li>
-              <li>
-                <Link
-                  href={siteConfig.legalLinks.cancellation}
-                  className="text-white/75 transition-colors hover:text-brand-amber"
-                >
-                  Chính sách hủy và hoàn tiền
-                </Link>
-              </li>
             </ul>
           </div>
         </div>
 
         <div className="mt-8 flex flex-col items-center justify-between gap-1.5 border-t border-white/10 pt-5 text-center text-xs text-white/60 sm:mt-10 sm:flex-row sm:gap-3 sm:pt-6 sm:text-left">
           <p>© 2026 {siteConfig.name}. Bảo lưu mọi quyền.</p>
-          <p>Dịch vụ phần mềm không chịu VAT · Sản phẩm phát triển tại Việt Nam</p>
+          <p>
+            Dịch vụ phần mềm không chịu VAT · Sản phẩm phát triển tại Việt Nam
+          </p>
         </div>
       </div>
     </footer>

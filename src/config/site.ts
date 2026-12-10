@@ -18,7 +18,6 @@ export interface SiteConfig {
   legalLinks: {
     terms: string;
     privacy: string;
-    cancellation: string;
   };
   socialLinks: {
     facebook: string;
@@ -54,7 +53,7 @@ export function withBasePath(path: string, basePath: string = BASE_PATH): string
 }
 
 export const siteConfig: SiteConfig = {
-  name: 'VIDEBrain KM',
+  name: 'VIDEBrain',
   fullName: 'VIDEBrain KM — Knowledge Management',
   tagline: 'Tri thức đúng nguồn, quyết định đúng hướng.',
   heroTitle: 'Hỏi thẳng vào tài liệu của bạn. Trả lời có dẫn nguồn, không bịa.',
@@ -73,13 +72,12 @@ export const siteConfig: SiteConfig = {
   },
   legalLinks: {
     terms: '/dieu-khoan-su-dung',
-    privacy: '/chinh-sach-bao-mat',
-    cancellation: '/chinh-sach-huy-va-hoan-tien',
+    privacy: '/chinh-sach-bao-mat'
   },
   socialLinks: {
-    facebook: 'https://www.facebook.com/profile.php?id=61596140511452',
+    facebook: 'https://www.facebook.com/profile.php?id=61597062362205',
     linkedin:
-      'https://www.linkedin.com/company/videbrain-organizational-second-brain/',
+      'https://www.linkedin.com/company/videbrain-organizational-second-brain/?viewAsMember=true',
   },
   media: {
     heroScreenshotSrc: null,
