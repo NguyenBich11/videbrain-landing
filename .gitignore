@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js build & static export
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
+~$*
+
+# Internal handoff briefs, raw design sources & internal specs (keep out of public repo)
+*.docx
+VIDEBrain KM Logo/
+VIDEBrain Logo.pdf
+docs/
+
+# Local AI / agentic config (Stealth Mode)
+CLAUDE.md
+AGENTS.md
+.agents/
+.claude/
+.opencode/
+.superpowers/
