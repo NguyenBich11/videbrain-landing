@@ -82,7 +82,6 @@ export const NAV_LINKS = [
   { href: '#cach-hoat-dong', label: 'Cách hoạt động' },
   { href: '#truong-hop-su-dung', label: 'Trường hợp sử dụng' },
   { href: '#tinh-nang', label: 'Tính năng' },
-  { href: '#bang-gia', label: 'Bảng giá' },
   { href: '#doanh-nghiep', label: 'Doanh nghiệp' },
 ] as const;
 

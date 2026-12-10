@@ -13,6 +13,7 @@ import {
   applyDemoRequest,
 } from '../src/lib/pricing';
 import {
+  NAV_LINKS,
   PAIN_POINTS,
   HOW_IT_WORKS_STEPS,
   USE_CASES,
@@ -267,12 +268,24 @@ test('withBasePath prefixes local assets and subpage anchors cleanly for GitHub 
     '/videbrain-landing/images/brand/logo-light.svg'
   );
   assert.equal(
-    withBasePath('/#bang-gia', '/videbrain-landing'),
-    '/videbrain-landing/#bang-gia'
+    withBasePath('/#doanh-nghiep', '/videbrain-landing'),
+    '/videbrain-landing/#doanh-nghiep'
   );
   assert.equal(
     withBasePath('https://www.facebook.com/profile.php?id=1', '/videbrain-landing'),
     'https://www.facebook.com/profile.php?id=1'
   );
-  assert.equal(withBasePath('#bang-gia', '/videbrain-landing'), '#bang-gia');
+  assert.equal(
+    withBasePath('#doanh-nghiep', '/videbrain-landing'),
+    '#doanh-nghiep'
+  );
+});
+
+test('pricing menu item and /dang-ky trial route are hidden for current preview', () => {
+  const navHrefs: readonly string[] = NAV_LINKS.map((link) => link.href);
+  assert.equal(navHrefs.includes('#bang-gia'), false);
+  assert.equal(
+    fs.existsSync(path.join(process.cwd(), 'src', 'app', 'dang-ky', 'page.tsx')),
+    false
+  );
 });

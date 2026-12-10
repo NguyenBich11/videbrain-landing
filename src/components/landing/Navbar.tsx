@@ -7,7 +7,7 @@ import { siteConfig, withBasePath } from '@/config/site';
 import { NAV_LINKS } from '@/data/landing';
 
 interface NavbarProps {
-  /** Use true on secondary routes (/dang-ky, legal pages) so hash links navigate back to /#section */
+  /** Use true on secondary routes (legal pages) so hash links navigate back to /#section */
   isSubpage?: boolean;
 }
 
@@ -54,17 +54,11 @@ export function Navbar({ isSubpage = false }: NavbarProps) {
         <div className="hidden items-center gap-3 md:flex">
           <a
             href={resolveHref(siteConfig.demoAnchor)}
-            className="inline-flex h-10 items-center justify-center rounded-lg border border-brand-stone bg-white px-4 text-sm font-semibold text-brand-espresso transition-colors hover:border-brand-terracotta/50 hover:bg-brand-ivory"
-          >
-            Đặt lịch demo
-          </a>
-          <Link
-            href={siteConfig.trialSignupUrl}
             className="inline-flex h-10 items-center justify-center gap-1.5 rounded-lg bg-brand-amber px-4 text-sm font-semibold text-brand-espressoDeep shadow-sm transition-colors hover:bg-brand-amberHover"
           >
-            Dùng thử ngay
+            Đặt lịch demo
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
+          </a>
         </div>
 
         <button
@@ -101,20 +95,13 @@ export function Navbar({ isSubpage = false }: NavbarProps) {
             ))}
           </nav>
           <div className="mt-4 flex flex-col gap-2.5 border-t border-brand-stone pt-4">
-            <Link
-              href={siteConfig.trialSignupUrl}
-              onClick={() => setMobileOpen(false)}
-              className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg bg-brand-amber px-4 text-sm font-semibold text-brand-espressoDeep transition-colors hover:bg-brand-amberHover"
-            >
-              Dùng thử ngay
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
             <a
               href={resolveHref(siteConfig.demoAnchor)}
               onClick={() => setMobileOpen(false)}
-              className="inline-flex min-h-[44px] w-full items-center justify-center rounded-lg border border-brand-stone bg-white px-4 text-sm font-semibold text-brand-espresso transition-colors hover:bg-brand-ivory"
+              className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg bg-brand-amber px-4 text-sm font-semibold text-brand-espressoDeep transition-colors hover:bg-brand-amberHover"
             >
               Đặt lịch demo doanh nghiệp
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>
         </div>

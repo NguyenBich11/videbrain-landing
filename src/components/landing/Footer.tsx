@@ -53,14 +53,6 @@ export function Footer({ isSubpage = false }: FooterProps) {
                   </a>
                 </li>
               ))}
-              <li>
-                <Link
-                  href={siteConfig.trialSignupUrl}
-                  className="font-semibold text-brand-amber transition-colors hover:text-brand-amberBright"
-                >
-                  Dùng thử ngay
-                </Link>
-              </li>
             </ul>
           </div>
 

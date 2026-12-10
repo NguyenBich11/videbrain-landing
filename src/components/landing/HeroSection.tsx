@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { ArrowRight, CheckCircle2, ShieldCheck } from 'lucide-react';
 import { siteConfig } from '@/config/site';
 import { HeroProductMockup } from './HeroProductMockup';
@@ -35,18 +34,12 @@ export function HeroSection() {
           </p>
 
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <Link
-              href={siteConfig.trialSignupUrl}
-              className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-brand-amber px-7 text-base font-semibold text-brand-espressoDeep shadow-sm transition-colors hover:bg-brand-amberHover sm:w-auto"
-            >
-              Dùng thử ngay
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
             <a
               href={siteConfig.demoAnchor}
-              className="inline-flex min-h-[48px] w-full items-center justify-center rounded-xl border border-brand-stone bg-white px-7 text-base font-semibold text-brand-espresso transition-colors hover:border-brand-terracotta/40 hover:bg-brand-ivory sm:w-auto"
+              className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-brand-amber px-7 text-base font-semibold text-brand-espressoDeep shadow-sm transition-colors hover:bg-brand-amberHover sm:w-auto"
             >
               Đặt lịch demo doanh nghiệp
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>
 
