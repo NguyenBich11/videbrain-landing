@@ -56,7 +56,8 @@ export const siteConfig: SiteConfig = {
   name: 'VIDEBrain',
   fullName: 'VIDEBrain KM — Knowledge Management',
   tagline: 'Tri thức đúng nguồn, quyết định đúng hướng.',
-  heroTitle: 'Hỏi thẳng vào tài liệu của bạn. Trả lời có dẫn nguồn, không bịa.',
+  heroTitle:
+    "Hỏi thẳng vào tài liệu của bạn. Trả lời có dẫn nguồn, không 'bịa', không 'ảo giác'.",
   heroSubtitle:
     'Trợ lý AI quản trị tri thức cho tổ chức: đưa tài liệu nội bộ vào kho có phân quyền, hỏi bằng tiếng Việt, nhận câu trả lời kèm trích dẫn nguồn và xuất báo cáo Word ngay lập tức.',
   // Static registration link — update to production signup URL before launch

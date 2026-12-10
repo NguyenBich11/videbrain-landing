@@ -105,7 +105,7 @@ export const PAIN_POINTS: PainPoint[] = [
   {
     id: 'hallucination-fear',
     tag: 'Rủi ro sai số liệu',
-    title: 'Sợ AI bịa số liệu',
+    title: "Sợ AI 'bịa' số liệu, 'ảo giác'",
     description:
       'Các công cụ AI phổ thông thường tự suy diễn câu trả lời trôi chảy nhưng sai điều khoản, sai con số và không chứng minh được trích từ văn bản nào.',
     impact: 'Không đủ độ tin cậy để đưa vào tờ trình, hợp đồng hay báo cáo.',
@@ -131,7 +131,7 @@ export const HOW_IT_WORKS_STEPS: HowItWorksStep[] = [
     step: '03',
     title: 'Nhận câu trả lời có dẫn nguồn hoặc xuất file Word',
     description:
-      'Mọi nhận định đều gắn trích dẫn nguồn chính xác đến từng tài liệu và số trang; thiếu căn cứ hệ thống sẽ từ chối trả lời thay vì bịa đặt.',
+      "Mọi nhận định đều gắn trích dẫn nguồn chính xác đến từng tài liệu và số trang; thiếu căn cứ hệ thống sẽ từ chối trả lời, không 'bịa', không 'ảo giác'.",
     outcome: 'Xuất thẳng ra file báo cáo Word (.docx) theo sườn mẫu, không chép tay.',
   },
 ];
@@ -410,7 +410,7 @@ export const TRUST_PILLARS: TrustPillar[] = [
     id: 'grounded',
     title: 'Câu trả lời bám nguồn, thiếu dữ liệu thì từ chối',
     description:
-      'Mọi thông tin trả ra đều gắn trích dẫn đối chiếu trực tiếp với văn bản nội bộ. Khi kho tri thức chưa có căn cứ, VIDEBrain KM thẳng thắn từ chối trả lời thay vì bịa đặt.',
+      "Mọi thông tin trả ra đều gắn trích dẫn đối chiếu trực tiếp với văn bản nội bộ. Khi kho tri thức chưa có căn cứ, VIDEBrain KM thẳng thắn từ chối trả lời, không 'bịa', không 'ảo giác'.",
     proof: 'Kiểm chứng được từng điều khoản & số trang',
   },
   {

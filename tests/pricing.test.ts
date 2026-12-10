@@ -288,4 +288,15 @@ test('pricing menu item and /dang-ky trial route are hidden for current preview'
     fs.existsSync(path.join(process.cwd(), 'src', 'app', 'dang-ky', 'page.tsx')),
     false
   );
+  assert.ok(siteConfig.heroTitle.includes("không 'bịa', không 'ảo giác'"));
+  const serializedLanding = JSON.stringify({
+    PAIN_POINTS,
+    HOW_IT_WORKS_STEPS,
+    TRUST_PILLARS,
+  });
+  assert.equal(serializedLanding.includes('bịa đặt'), false);
+  assert.ok(HOW_IT_WORKS_STEPS[2].description.includes("không 'bịa', không 'ảo giác'"));
+  assert.ok(TRUST_PILLARS[0].description.includes("không 'bịa', không 'ảo giác'"));
+  assert.ok(PAIN_POINTS[2].title.includes("'bịa'"));
+  assert.ok(PAIN_POINTS[2].title.includes("'ảo giác'"));
 });

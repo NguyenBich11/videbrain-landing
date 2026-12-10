@@ -281,7 +281,7 @@ export function HeroProductMockup() {
             <div className="space-y-4">
               <div className="rounded-xl border border-brand-stone bg-brand-ivory px-3.5 py-3">
                 <p className="text-[11px] font-semibold uppercase tracking-wider text-brand-muted">
-                  Câu hỏi kiểm thử chống bịa số liệu
+                  Câu hỏi kiểm thử — không &apos;bịa&apos;, không &apos;ảo giác&apos;
                 </p>
                 <p className="mt-1 text-sm font-medium text-brand-espressoDeep">
                   Hợp đồng mẫu EPC 2026 quy định tỷ lệ chiết khấu thanh toán sớm
